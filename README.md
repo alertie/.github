@@ -6,4 +6,4 @@
 
 Created using built-in image generation: a white alert bell with a lightning cutout and orange signal arcs on deep petrol, with a matching banner reading “Mobile alert management.”
 
-Upload the avatar separately in GitHub organization settings.
+Upload the avatar separately in GitHub organization settings. GitHub only accepts profile pictures smaller than 1 MB, so keep `avatar.png` below that when replacing it.
